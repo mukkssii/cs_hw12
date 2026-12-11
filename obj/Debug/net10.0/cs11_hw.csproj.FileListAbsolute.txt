@@ -1,0 +1,15 @@
+E:\ProjectsCs\cs11_hw\cs11_hw\bin\Debug\net10.0\cs11_hw.exe
+E:\ProjectsCs\cs11_hw\cs11_hw\bin\Debug\net10.0\cs11_hw.deps.json
+E:\ProjectsCs\cs11_hw\cs11_hw\bin\Debug\net10.0\cs11_hw.runtimeconfig.json
+E:\ProjectsCs\cs11_hw\cs11_hw\bin\Debug\net10.0\cs11_hw.dll
+E:\ProjectsCs\cs11_hw\cs11_hw\bin\Debug\net10.0\cs11_hw.pdb
+E:\ProjectsCs\cs11_hw\cs11_hw\obj\Debug\net10.0\cs11_hw.GeneratedMSBuildEditorConfig.editorconfig
+E:\ProjectsCs\cs11_hw\cs11_hw\obj\Debug\net10.0\cs11_hw.AssemblyInfoInputs.cache
+E:\ProjectsCs\cs11_hw\cs11_hw\obj\Debug\net10.0\cs11_hw.AssemblyInfo.cs
+E:\ProjectsCs\cs11_hw\cs11_hw\obj\Debug\net10.0\cs11_hw.csproj.CoreCompileInputs.cache
+E:\ProjectsCs\cs11_hw\cs11_hw\obj\Debug\net10.0\cs11_hw.dll
+E:\ProjectsCs\cs11_hw\cs11_hw\obj\Debug\net10.0\refint\cs11_hw.dll
+E:\ProjectsCs\cs11_hw\cs11_hw\obj\Debug\net10.0\cs11_hw.pdb
+E:\ProjectsCs\cs11_hw\cs11_hw\obj\Debug\net10.0\cs11_hw.genruntimeconfig.cache
+E:\ProjectsCs\cs11_hw\cs11_hw\obj\Debug\net10.0\ref\cs11_hw.dll
+E:\ProjectsCs\cs11_hw\cs11_hw\obj\Debug\net10.0\cs11_hw.csproj.Up2Date
